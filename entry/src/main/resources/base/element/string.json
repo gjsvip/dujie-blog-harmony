@@ -1,0 +1,36 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "渡劫博客 HarmonyOS 客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "渡劫博客 WebView 客户端"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "渡劫博客"
+    },
+    {
+      "name": "app_name",
+      "value": "渡劫博客"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "用于加载网页内容"
+    },
+    {
+      "name": "permission_camera_reason",
+      "value": "用于拍照上传图片"
+    },
+    {
+      "name": "permission_read_reason",
+      "value": "用于读取相册图片"
+    },
+    {
+      "name": "permission_write_reason",
+      "value": "用于保存图片到相册"
+    }
+  ]
+}
